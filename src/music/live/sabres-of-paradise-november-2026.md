@@ -16,4 +16,6 @@ The venue was great although the alcohol free options at the bar was just lager 
 
 The gig was absolutely astounding, in fact it may be the gig of the year, all I can say is Billy Nomates has to slay it on Monday to beat this.
 
+I literally did not stop dancing all the way through and I even shouted **More Acid**.
+
 I managed to get a set list but the have reused it from Mucky Weekender, but the set they played was the same and also the same as what they played at [Bearded Theory](/music/festivals/bearded-theory-2026/).
