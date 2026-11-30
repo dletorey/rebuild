@@ -6,7 +6,8 @@ tags: ["Costa Rica", "Animals", "San Jose", "Tortuguero", "Limon", "La Fortuna",
 date: '2026-12-18'
 ---
 
-This is just a list of all the different animals I have seen in Costa Rica. [Read about my trip to Costa Rica](/costa-rica/).
+This page is in preparation of our Trip to Costa Rica.
+<!-- This is just a list of all the different animals I have seen in Costa Rica. [Read about my trip to Costa Rica](/costa-rica/). -->
 
 ## San Jose
 
