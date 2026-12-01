@@ -14,7 +14,7 @@ After finding out that [The Sabres of Paradise](https://thesabresofparadise.com/
 
 The venue was great although the alcohol free options at the bar was just lager and no pale ales or IPAs.
 
-The gig was absolutely astounding, in fact it may be the gig of the year, all I can say is Billy Nomates has to slay it on Monday to beat this.
+The gig was absolutely astounding, in fact it may be the gig of the year, all I can say is [Billy Nomates](/music/live/billy-nomates-november-2026/) has to slay it on Monday to beat this.
 
 I literally did not stop dancing all the way through and I even shouted **More Acid**.
 

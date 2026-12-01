@@ -13,3 +13,5 @@ setlists:
 ---
 
 **{{ description }}**
+
+While this was not as good as [The Sabres of Paradise](/music/live/sabres-of-paradise-november-2026/) gig from Saturday, the set list and energy were absolutely superb and we all danced all night. She never lets you down and she has promised a new album next year.
