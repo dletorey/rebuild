@@ -2,7 +2,7 @@
 title: "Ba Na Hills"
 subTitle: "not feeling well and Lando wins the Title"
 description: "Today Susan and I ventured to Ba Na Hills, I became ill and we watched the Grand Prix to see Lando Norris win the drivers championship."
-tags: ["Da Nang", "Ba Na Hills", "Grand Prix"]
+tags: ["Da Nang", "Ba Na Hills", "Grand Prix", "Vietnam"]
 date: "2025-12-07"
 album: https://flickr.com/photos/dletorey/albums/72177720330844429
 oldUrl: /se-asia/ba-na-hills/

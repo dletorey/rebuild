@@ -2,7 +2,7 @@
 title: "Goodbye Thailand"
 subTitle: "Transfer from Phuket (HKT) to Siem Reap (SAI)"
 description: "Today we are leaving Thailand and going to Siem Reap in Cambodia."
-tags: ["Phuket", "Siem Reap", "Cambodia"]
+tags: ["Phuket", "Siem Reap", "Cambodia", "Thailand"]
 date: "2025-11-29"
 album: https://www.flickr.com/gp/dletorey/P7HZj14JUB
 oldURL: /se-asia/goodbye-thailand/

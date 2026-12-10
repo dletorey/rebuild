@@ -2,7 +2,7 @@
 title: "Hanoi Day 2"
 subTitle: "Rain, Specialisation, Train Street and Water puppets"
 description: "We spent the day exploring the streets of Hanoi had a beer, or two, on Train Street and Saw a Water Puppet show."
-tags: ["Hanoi", "Shops", "Train Street", "Water Puppets", "Craft Beer"]
+tags: ["Hanoi", "Shops", "Train Street", "Water Puppets", "Craft Beer", "Vietnam"]
 date: '2025-12-13'
 album: https://flickr.com/photos/dletorey/albums/72177720330879751/
 oldUrl: /se-asia/hanoi-day-2/

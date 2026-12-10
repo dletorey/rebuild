@@ -2,7 +2,7 @@
 title: "Transfer Day"
 subTitle: "Chiang Mai (CNX) to Phuket (HKT)"
 description: ""
-tags: ["Chiang Mai", "Phuket"]
+tags: ["Chiang Mai", "Phuket", "Thailand"]
 date: '2025-11-27'
 album: https://flickr.com/photos/dletorey/albums/72177720330579955
 oldURL: /se-asia/transfer-day-chx-hkt/

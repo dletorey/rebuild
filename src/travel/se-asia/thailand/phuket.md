@@ -2,7 +2,7 @@
 title: "Phuket"
 subTitle: "Crabs, Squirrels, Plants & Hat Envy"
 description: "Today we had a day in Phuket, walked along the beach, relaxed by the pool and went to Duck Spicy."
-tags: ["Phuket", "Animals"]
+tags: ["Phuket", "Animals", "Thailand"]
 date: "2025-11-28"
 album: https://flickr.com/photos/dletorey/albums/72177720330587130
 oldURL: /se-asia/phuket/
