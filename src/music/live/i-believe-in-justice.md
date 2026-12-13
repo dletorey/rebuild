@@ -1,6 +1,6 @@
 ---
 title: "I believe in Justice"
-subtitle: "New Model Army live at Roundhouse"
+subTitle: "New Model Army live at Roundhouse"
 description: "For the second time this year I have attended a gig, in a circular venue, that I didn’t buy a ticket for."
 date: '2026-12-13'
 tags: ["New Model Army", "Roundhouse", "Camden", "London"]
