@@ -1,8 +1,8 @@
-// export default {
+export default {
 //   layout: "books",
 //   contentType: "book",
-//   tags: ["book"],
+tags: ["Book"]
 //   eleventyComputed: {
 //     permalink: "/books/{{ page.fileSlug }}/index.html",
 //   }
-// }
+}
