@@ -6,15 +6,9 @@ updated: "2026-03-09"
 tags: ["More Acid", "Acid House", "Filter Sequence", "Dubrek Studios", "Derby"]
 album: https://www.flickr.com/photos/dletorey/albums/72177720332518188
 oldUrl: /leets/more-acid/
-setlist:
+setlists:
   - url: https://www.setlist.fm/setlist/filter-sequence/2026/dubrek-studios-derby-england-1b485934.html
-  - tracks:
-      - Filter Theme
-      - Acid Jubilee (Featuring Dave Letorey)
-      - More Acid (Featuring Dave Letorey)
-      - Library Hippie
-      - Field of Dreams (Featuring Amanda Danisa)
-      - Garvey Haircut (Featuring Amanda Danisa)
+    artist: "Filter Sequence"
 ---
 
 ## Happy 303 day

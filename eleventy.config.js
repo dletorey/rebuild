@@ -9,6 +9,7 @@ import { filterByKey } from './src/filters/array-filters.js';
 import { mdLine, mdBlock } from './src/filters/markdown-filters.js';
 import 'dotenv/config'; // loads .env into process.env
 import flickrAlbum from './src/_components/flickr-album/eleventy-flickr-album.js';
+import setlists from './src/_components/setlists/eleventy-setlists.js';
 
 export default function (eleventyConfig) {
 	// Add filters
@@ -37,6 +38,7 @@ export default function (eleventyConfig) {
 		components: "src/_components/**/*.webc"
 	});
 	eleventyConfig.addPlugin(flickrAlbum);
+	eleventyConfig.addPlugin(setlists);
 	// markdownIt settings
 	let options = {
 		html: true,

@@ -4,6 +4,9 @@ description: "Florence + the Machine perform Lungs at The Royal Albert Hall with
 tags: ["Florence + the Machine", "Live", "BBC", "Proms"]
 date: "2024-09-27"
 oldUrl: /posts/florence-prom69/
+setlists:
+  - url: https://www.setlist.fm/setlist/florence-the-machine/2024/royal-albert-hall-london-england-4ba80722.html
+    artist: "Florence + the Machine"
 ---
 
 Back in April it was announced that [Florence + the Machine](https://en.wikipedia.org/wiki/Florence_and_the_Machine) would play the Proms with a full orchestra, performing her first album [Lungs](<https://en.wikipedia.org/wiki/Lungs_(album)>). I immediately messaged my friend, Nyika, to confirm that she wanted to attend with me. We first saw Florence together at Glastonbury 2009.
@@ -31,7 +34,3 @@ Here in the UK we have the [British Broadcasting Corporation (BBC)](https://en.w
 Without the BBC concerts like the Proms would not happen, they also put on other events such as Radio One big weekend, Radio Two in the Park, that bring international artist to different cities around the country.
 
 I can not express how important the BBC is to the UK and the world and if it were to be unfunded and go away I'd be devastated, can you even image listening to the Radio or watching TV with adverts and the owner pushing their own agenda???
-
-## Set List
-
-[![Florence + the Machine Symphony of Lungs Setlist BBC Proms 2024](/images/music/live/florence/symphony-of-lungs.png)](https://www.setlist.fm/setlist/florence-the-machine/2024/royal-albert-hall-london-england-4ba80722.html)

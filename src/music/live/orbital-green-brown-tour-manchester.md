@@ -14,38 +14,9 @@ tags:
 date: "2024-05-04"
 album: https://www.flickr.com/photos/dletorey/albums/72177720332524672
 oldUrl: /leets/orbital-green-brown-tour-manchester/
-setlist:
+setlists:
   - url: https://www.setlist.fm/setlist/orbital/2024/o2-victoria-warehouse-manchester-england-6babd6c2.html
-  - tracks:
-      - Green:
-          - The Moebius
-          - Speed Freak
-          - Macro Head
-          - Oolaa
-          - Desert Storm
-          - Fahrenheit 303
-          - Steel Cube Idolatry
-          - High Rise
-          - Torpedo Town
-          - Chime
-          - Midnight
-          - Belfast / Tonight in Belfast
-      - Brown:
-          - Time Becomes
-          - Planet of the Shapes
-          - Lush 3-1
-          - Lush 3-2
-          - Impact (The Earth Is Burning)
-          - Remind
-          - Walk Now...
-          - Monday
-          - Halcyon + On + On
-          - Input Out
-      - Encore:
-          - Spicy
-          - Dirty Rat
-          - Satan / Beelzedub
-          - Where Is It Going?
+    artist: "Orbital"
 ---
 
 So tonight was the fourth night, for me, of [Orbital’s](https://orbitalofficial.com/) [Green](https://album.link/gb/i/1313447481)/[Brown](https://album.link/gb/i/1320062319) [tour](https://orbitalofficial.com/2023/10/13/the-green-album-live-2024/). The previous weekend I attended:
@@ -73,7 +44,3 @@ In the second half of the show the version of <a href="https://song.link/gb/i/13
 We didn't hang around tonight after the show as Sarah and I needed to get back to Greetland and every one else was getting up early to go to the final show in Dublin. Lots were trying to persuade me to go too and as much as I did want to I hadn't been home of a week and I didn't have my passport so it wasn't even an option.
 
 Over all I am delighted that I went, it was a great night and the tour has been fantastic. Until next time, hopefully a <a href="Snivilisation">Snivilisation</a> tour. Other than the festival sets I still have this year, but they will be very different.
-
-## Set List
-
-[![Orbital Setlist O2 Victoria Warehouse, Manchester, England, Green / Brown Album Tour 2024](/images/music/live/orbital/orbital-manchester-2024-05-04-setlist.jpg)](https://www.setlist.fm/setlist/orbital/2024/o2-victoria-warehouse-manchester-england-6babd6c2.html)

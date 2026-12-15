@@ -21,6 +21,9 @@
 		<section class="content">
 			{{ content | safe }}
 		</section>
+		{% if setlists %}
+			{% setlists setlists %}
+		{% endif %}
 		{% if album %}
 			{% flickrAlbum album %}
 		{% endif %}

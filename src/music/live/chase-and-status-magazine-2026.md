@@ -5,7 +5,9 @@ description: "Section 63, Chase and Statuses _ground breaking_ and _immersive_ e
 tags: ["Chase & Status", "Magazine", "Greenwich", "London"]
 date: "2026-05-15"
 updated: "2026-05-16"
-setlist: https://www.setlist.fm/setlist/chase-and-status/2026/magazine-london-london-england-7b7656ac.html
+setlists: 
+  - url: https://www.setlist.fm/setlist/chase-and-status/2026/magazine-london-london-england-7b7656ac.html
+    artist: "Chase & Status"
 # album: 
 ---
 

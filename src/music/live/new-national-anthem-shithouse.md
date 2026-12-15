@@ -5,27 +5,11 @@ date: "2026-02-14"
 tags: ["Big Special", "Gans", "Nottingham", "Live"]
 album: https://www.flickr.com/photos/dletorey/albums/72177720332501542
 oldUrl: /leets/new-national-anthem-shithouse/
-setlist:
+setlists:
   - url: https://www.setlist.fm/setlist/big-special/2026/rescue-rooms-nottingham-england-3b47a028.html
-  - tracks:
-      - BLACK COUNTRY GOTHIC
-      - HUG A BASTARD.
-      - GOD SAVE THE PONY.
-      - DESPERATE BREAKFAST
-      - THIS HERE AIN'T WATER
-      - MONGREL
-      - BLACK DOG/WHITE HORSE
-      - SLUGLIFE
-      - DRAGGED UP A HILL (and thrown down the other side)
-      - THIN HORSES.
-      - SHOP MUSIC.
-      - PROFESSIONALS.
-      - YESBOSS.
-      - SHITHOUSE
-  - Encore:
-      - TREES
-      - FOR THE BIRDS
-      - DiG!
+    artist: "Big Special"
+  - url: https://www.setlist.fm/setlist/gans/2026/rescue-rooms-nottingham-england-2b47a0f2.html
+    artist: "GANS"
 ---
 
 A week ago I said to Susan:
@@ -36,7 +20,7 @@ It turns out it was.
 
 ## No tickets
 
-Only thing was I didn’t have tickets and when I looked it was all sold out! I thought that Big Special were playing [Rock City]() but oh no they were playing next door at [Rescue Rooms]() a much smaller venue. So I had to rely on [Twickets](https://twickets.live).
+Only thing was I didn’t have tickets and when I looked it was all sold out! I thought that Big Special were playing [Rock City](https://rock-city.co.uk/) but oh no they were playing next door at [Rescue Rooms](https://www.rescuerooms.com/) a much smaller venue. So I had to rely on [Twickets](https://twickets.live).
 
 Thursday had come round and not a thing at all had been posted on Twickets. Friday was busy. I started by heading to Mackbear (my local coffee shop) for coffee and spinach borek. While there I did some more prep work for [State of the Browser](https://2026.stateofthebrowser.com), do this at 8am I got a notification from Twickets because it was so early I was able to bag one ticket for Big Special.
 
