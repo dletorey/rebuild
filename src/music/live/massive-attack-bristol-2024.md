@@ -2,7 +2,10 @@
 title: "Massive Attack live on Clifton Downs Bristol"
 description: "I've seen massive attack live now over 20 times and this is definitely the best."
 tags: ["Massive Attack", "Bristol", "Live", "Concert"]
-date: "2024-08-27"
+date: "2024-08-25"
+setlists:
+  - url: https://www.setlist.fm/setlist/massive-attack/2024/clifton-down-bristol-england-23abd8e7.html
+    artist: "Massive Attack"
 oldUrl: /posts/massive-attack-bristol-2024/
 ---
 
@@ -47,7 +50,3 @@ It was so good we even looked into going to see them in Portugal later this week
 ---
 
 **Update** (28/08/2024) The concert was so great that while writing this post I had totally forgotten that it rained solidly for a good hour of the concert. I was also so enthralled that I took zero photos.
-
-## Set List
-
-[![Massive Attack Setlist Act 1.5 Climate Action Accelerator 2024](/images/music/live/massive-attack/massive-attack-2024-08-25-selist.png)](https://www.setlist.fm/setlist/massive-attack/2024/clifton-downs-bristol-england-23abd8e7.html)

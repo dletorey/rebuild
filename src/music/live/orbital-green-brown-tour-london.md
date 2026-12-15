@@ -14,39 +14,9 @@ tags:
 date: "2024-04-27"
 album: https://www.flickr.com/photos/dletorey/albums/72177720332553544
 oldUrl: /leets/orbital-green-brown-tour-london/
-setlist:
+setlists:
   - url: https://www.setlist.fm/setlist/orbital/2024/troxy-london-england-7babd6d8.html
-  - tracks:
-      - Green:
-          - The Moebius
-          - Speed Freak
-          - Macro Head
-          - Oolaa
-          - Desert Storm
-          - Fahrenheit 303
-          - Steel Cube Idolatry
-          - High Rise
-          - Torpedo Town (PKA Untitled)
-          - Chime
-          - Midnight
-          - Belfast
-          - I Think It’s Disgusting
-      - Brown:
-          - Time Becomes
-          - Planet of the Shapes
-          - Lush 3-1
-          - Lush 3-2
-          - Impact (The Earth Is Burning)
-          - Remind
-          - Walk Now
-          - Monday
-          - Halcyon + On + On
-          - Input Out
-      - Encore:
-          - Spicy
-          - Dirty Rat
-          - Satan
-          - Where Is It Going?
+    artist: "Orbital"
 ---
 
 So tonight was the second night, for me, of [Orbital’s](https://orbitalofficial.com/) [Green](https://album.link/gb/i/1313447481)/[Brown](https://album.link/gb/i/1320062319) [tour](https://orbitalofficial.com/2023/10/13/the-green-album-live-2024/). Last night was <a href="/leets/orbital-green-brown-tour-birmingham">Birmingham</a>, before I start on today this post has got a message for Birmingham, where was your bass?
@@ -68,7 +38,3 @@ The version of <a href="https://song.link/gb/i/1320062960">Lush</a> tonight was 
 So the glasses that I have to wear are automatically react to the light so as it gets brighter they get darker. This feature is amazing when you are outside in the sun or driving, but not so at an Orbital gig. The lights and visuals were so bright that my glasses assumed that I was basking in the sun and went as dark as they could. So much so that when all the lights went out and I turned round Jane said to me hi Dave and I literally could not see her at all. After a few seconds for my glasses to adjust there she was.
 
 At the end of the gig those that were still around gathered [down the front for the group photo](https://flickr.com/photos/dletorey/53684065998/in/album-72177720316543791/lightbox/). After that folk went to get coats merch and we tried to go to [Craft Beer Co Limehouse](http://www.thecraftbeerco.com/limehouse) not the largest place, but close and already rammed. Some of us managed to get in and get a drink but not all. I had a great time catching up with Phil about life and the gig before heading home, fortunately the bus went from the pub all the way home, winner. After a quick shower I was in bed by 1:30 ready to do it all again tomorrow.
-
-## Set List
-
-[![Orbital Setlist Troxy, London, England, Green / Brown Album Tour 2024](/images/music/live/orbital/orbital-troxy-2024-04-27-setlist.jpg)](https://www.setlist.fm/setlist/orbital/2024/troxy-london-england-7babd6d8.html)

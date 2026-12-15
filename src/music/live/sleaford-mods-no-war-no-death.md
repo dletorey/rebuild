@@ -5,34 +5,11 @@ date: "2026-03-08"
 tags: ["Sleaford Mods", "Live", "Orbital", "DJ Set", "Brixton"]
 album: https://www.flickr.com/photos/dletorey/albums/72177720332495395/
 oldUrl: /leets/sleaford-mods-no-war-no-death/
-setlist:
+setlists:
   - url: https://www.setlist.fm/setlist/sleaford-mods/2026/o2-academy-brixton-london-england-341e9eb.html
-  - tracks:
-      - The Unwrap
-      - The Good Life (with Gwendoline Christie)
-      - Megaton
-      - T.C.R.
-      - Dad's Corner
-      - Shoving the Images
-      - Flood the Zone (with Liam Bailey)
-      - I Don't Rate You
-      - Mork n Mindy
-      - Gina Was
-      - No Touch (with Sue Tompkins)
-      - UK GRIM
-      - Elitist G.O.A.T.
-      - Kebab Spider
-      - Bad Santa
-      - The Demise of Planet X
-      - Bang Someone Out
-      - A Little Ditty
-      - Kill List (with Snowy)
-      - Double Diamond
-      - Force 10 From Navarone
-      - West End Girls (Pet Shop Boys cover)
-      - Tied Up in Nottz
-      - Jobseeker
-      - Tweet Tweet Tweet
+    artist: "Sleaford Mods"
+  - url: https://www.setlist.fm/setlist/orbital/2026/o2-academy-brixton-london-england-634aa253.html
+    artist: "Orbital"
 ---
 
 ## Orbital DJ Set

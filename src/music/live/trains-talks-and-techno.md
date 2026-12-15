@@ -2,8 +2,13 @@
 title: "Trains, Talks & Techno!"
 description: "I traveled to Bristol for Web Dev Conf & Cardiff for Orbital and Leftfield and was delayed multiple times by multiple trains."
 tags: ["Train Delays", "Live", "Orbital", "Leftfield", "Bristol", "Cardiff"]
-date: "2024-09-30"
+date: "2024-09-27"
 oldUrl: /posts/trains-talks-and-techno/
+setlists:
+  - url: https://www.setlist.fm/setlist/orbital/2024/utilita-arena-cardiff-cardiff-wales-3ba98894.html
+    artist: "Orbital"
+  - url: https://www.setlist.fm/setlist/leftfield/2024/utilita-arena-cardiff-cardiff-wales-2ba98896.html
+    artist: "Leftfield"
 ---
 
 ## Trains
@@ -133,13 +138,3 @@ And Ian pointed out to me on the way back that he hadn't realised out of all of 
 But the noise was just thunderous. And at the end of the night my knees absolutely hated leftfield. But my ears and my heart absolutely loved it.
 
 Thank you guys.
-
-## Set Lists
-
-### Orbital tracks
-
-[![Orbital Setlist Utilita Arena Cardiff, Cardiff, Wales 2024. Intro, Deeper, Where Is It Going? Dirty Rat, Satan/Beelzedub, Home (Hottest Day On Record Mix), Are You Alive? Lush 3, Impact (The Earth Is Burning) (with Greta Thunberg) Remind, Halcyon + On + On (with Belinda Carlile & Bon Jovi), Belfast, Chime](/images/music/live/talks-trains-techno/orbital-setlist-cardiff-2024.png)](https://www.setlist.fm/setlist/orbital/2024/utilita-arena-cardiff-cardiff-wales-3ba98894.html)
-
-### Leftfield tracks
-
-[![Leftfield Setlist Utilita Arena Cardiff, Cardiff, Wales 2024. Intro, Making A Difference, Black Flute, Release the Pressure, Inspection (Check One), Afrika Shox, Power Of Listening, Accumulator, Melt, Song of Life, Phat Planet](/images/music/live/talks-trains-techno/leftfield-setlist-cardiff-2024.png)](https://www.setlist.fm/setlist/leftfield/2024/utilita-arena-cardiff-cardiff-wales-2ba98896.html)

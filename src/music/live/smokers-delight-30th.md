@@ -12,8 +12,9 @@ tags:
     "In a Space Outta Sound"
   ]
 album: https://www.flickr.com/photos/dletorey/albums/72177720332518243/
-setlist:
+setlists:
   - url: https://www.setlist.fm/setlist/nightmares-on-wax/2026/royal-albert-hall-london-england-7349965d.html
+    artist: "Nightmares on Wax"
 oldUrl: /leets/smokers-delight-30th/
 ---
 

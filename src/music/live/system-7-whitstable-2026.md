@@ -4,7 +4,9 @@ subTitle: "In a church hall"
 description: "I got to see System 7 in a tiny 180 capacity venue"
 tags: ["System 7", "Umbrella Centre", "Kent", "Whitstable"]
 date: "2026-05-01"
-setlist: https://www.setlist.fm/setlist/system-7/2026/st-marys-hall-whitstable-umbrella-community-centre-whitstable-england-33777459.html
+setlists:
+  - url: https://www.setlist.fm/setlist/system-7/2026/st-marys-hall-whitstable-umbrella-community-centre-whitstable-england-33777459.html
+    artist: "System 7"
 album: https://flickr.com/photos/dletorey/albums/72177720333421410
 ---
 

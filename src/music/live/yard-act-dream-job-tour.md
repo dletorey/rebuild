@@ -6,27 +6,9 @@ rating: 5
 date: "2024-03-28"
 album: https://www.flickr.com/photos/dletorey/albums/72177720332524947
 oldUrl: /leets/yard-act-dream-job-tour/
-setlist:
+setlists:
   - url: https://www.setlist.fm/setlist/yard-act/2024/eventim-apollo-london-england-13aa4d51.html
-  - tracks:
-      - An Illusion
-      - §Dead Horse
-      - When the Laughter Stops
-      - Petroleum
-      - Pour Another
-      - Fizzy Fish
-      - We Make Hits
-      - Happy Birthday to You (Mildred J. Hill & Patty Hill cover) (Sung to Tarra)
-      - Peanuts (selected by Tarra wheel spin)
-      - Witness (Can I Get A?)
-      - Down by the Stream
-      - Dream Job
-      - Payday
-      - The Overload
-      - A Vineyard for the North
-      - Encore:
-          - 100% Endurance
-          - The Trench Coat Museum
+    artist: "Yard Act"
 ---
 
 Last night I went to see Yard Act at Hammersmith Apollo. This was the second time this year seeing them, the first was at [Pryzm Kington](https://www.setlist.fm/setlist/yard-act/2024/pryzm-kingston-upon-thames-england-2bad0066.html) for their Album launch of [Where's my Utopia](https://en.wikipedia.org/wiki/Where%27s_My_Utopia%3F).
@@ -47,10 +29,6 @@ If you get a chance to [see them this year](https://www.yardactors.com/live/) th
 
 - [Yineyard for the North](https://vimeo.com/928332153)
 - [The trench coat museum](https://vimeo.com/928335236)
-
-### Set List
-
-[![Yard Act Setlist Dream Job Tour 27 March 2024](/images/music/live/yard-act/yard-act-setlist-29-03-2024.png)](https://www.setlist.fm/setlist/yard-act/2024/eventim-apollo-london-england-13aa4d51.html)
 
 ### Albums
 

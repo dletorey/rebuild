@@ -15,30 +15,9 @@ date: "2025-08-24"
 photo: /img/basement-jaxx/wheres-your-head-at-og.jpg
 album: https://www.flickr.com/photos/dletorey/albums/72177720332519035
 oldUrl: /leets/wheres-your-head-at/
-setlist:
+setlists:
   - url: https://www.setlist.fm/setlist/basement-jaxx/2025/crystal-palace-bowl-london-england-2b5b78fa.html
-  - tracks:
-      - Good Luck
-      - Bingo Bango
-      - Jump n' Shout
-      - Raindrops
-      - Do Your Thing
-      - (Unknown)
-      - Fly Life
-      - Red Alert
-      - (Unknown)
-      - Romeo
-      - (Unknown)
-      - Rendez-Vu
-      - Never Say Never
-      - Oh My Gosh
-      - Jus 1 Kiss
-      - Cish Cash
-      - Where's Your Head At
-      - encore:
-          - Express Yourself
-          - Samba Magic
-          - Bambina
+    artist: "Basement Jaxx"
 ---
 
 ## Mental Health
@@ -92,10 +71,6 @@ The support acts were:
 ### Set
 
 Basement Jaxx set was superb and one of the best gigs I have attended this year. The crowd were incredible and hardly anyone had their phones out filming except when they played [Where's your head at](https://song.link/i/27530464) just before the encore, everyone was just dancing and partying. Such an incredible experience, go see Basement Jaxx if you can.
-
-#### Setlist
-
-[![Basement Jaxx Setlist South Facing: 22 August 2025](/images/music/live/basement-jaxx/basement-jaxx-2025-08-22-setlist.png)](https://www.setlist.fm/setlist/basement-jaxx/2025/crystal-palace-bowl-london-england-2b5b78fa.html)
 
 #### Photos
 

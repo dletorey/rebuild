@@ -14,37 +14,9 @@ tags:
 date: "2024-04-28"
 album: https://www.flickr.com/photos/dletorey/albums/72177720332524442
 oldUrl: /leets/orbital-green-brown-tour-nottingham/
-setlist:
+setlists:
   - url: https://www.setlist.fm/setlist/orbital/2024/rock-city-nottingham-england-73abd6d1.html
-  - tracks:
-      - Green:
-          - The Moebius
-          - Speed Freak
-          - Macro Head
-          - Oolaa
-          - Desert Storm
-          - Fahrenheit 303
-          - Steel Cube Idolatry
-          - High Rise
-          - Torpedo Town (PKA Untitled)
-          - Chime
-          - Midnight
-          - Belfast
-      - Brown:
-          - Time Becomes
-          - Planet of the Shapes
-          - Lush 3-1
-          - Lush 3-2
-          - Impact (The Earth Is Burning)
-          - RemindWalk Now...
-          - Monday
-          - Halcyon + On + On
-          - Input Out
-      - Encore:
-          - Spicy
-          - Dirty Rat
-          - Satan
-          - Where Is It Going?
+    artist: "Orbital"
 ---
 
 So tonight was the third night, for me, of [Orbital’s](https://orbitalofficial.com/) [Green](https://album.link/gb/i/1313447481)/[Brown](https://album.link/gb/i/1320062319) [tour](https://orbitalofficial.com/2023/10/13/the-green-album-live-2024/). Friday night was <a href="/leets/orbital-green-brown-tour-birmingham">Birmingham</a> and last night was <a href="/leets/orbital-green-brown-tour-london">London</a>.
@@ -76,7 +48,3 @@ Then into the encore they played <a href="https://song.link/gb/i/1738522504">Sat
 Tony and I left early, due to 3 nights of dancing and having to get up early yet again to go to Alton Towers. While working round to the car park we passed the tour bus and who should appear but Phil. There were a bunch of kids (19 year olds), who told us that they were in a band a bit like [Radiohead](https://en.wikipedia.org/wiki/Radiohead) and asked me if I'd heard of Radiohead (lol). They were very passionate about the gig and told Phil how it was the best gig they'd every been to. They asked for signatures and photos and selfies off of Phil. Then one of them ask phil "Can I ask you a question", Phils response was hilarious. Eventually they asked can we make a video and said to Phil can you please say Listen to [Band name]. To which he replied I'm not doing that you might be _white supremacist_.
 
 Quality night and I may go to Manchester next Saturday… (from future me, I did indeed go to Manchester).
-
-## Set List
-
-[![Orbital Setlist Rock City, Nottingham, England, Green / Brown Album Tour 2024](/images/music/live/orbital/orbital-rock-city-2024-04-28-setlist.jpg)](https://www.setlist.fm/setlist/orbital/2024/rock-city-nottingham-england-73abd6d1.html)

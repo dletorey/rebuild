@@ -15,39 +15,9 @@ tags:
 date: "2024-04-26"
 album: https://www.flickr.com/photos/dletorey/albums/72177720332518680
 oldUrl: /leets/orbital-green-brown-tour-birmingham/
-setlist:
+setlists:
   - url: https://www.setlist.fm/setlist/orbital/2024/o2-institute-birmingham-england-73abd6e5.html
-  - tracks:
-      - Green:
-          - The Moebius
-          - Speed Freak
-          - Macro Head
-          - Oolaa
-          - Desert Storm
-          - Fahrenheit 303
-          - Steel Cube Idolatry
-          - High Rise
-          - Torpedo Town (PKA Untitled)
-          - Chime
-          - Midnight
-          - Belfast
-          - I Think It’s Disgusting
-      - Brown:
-          - Time Becomes
-          - Planet of the Shapes
-          - Lush 3-1
-          - Lush 3-2
-          - Impact (The Earth Is Burning)
-          - Remind
-          - Walk Now
-          - Monday
-          - Halcyon + On + On
-          - Input Out
-      - Encore:
-          - Spicy
-          - Dirty Rat
-          - Satan
-          - Where Is It Going?
+    artist: "Orbital"
 ---
 
 So tonight was the first night, for me, of [Orbital’s](https://orbitalofficial.com/) [Green](https://album.link/gb/i/1313447481)/[Brown](https://album.link/gb/i/1320062319) [tour](https://orbitalofficial.com/2023/10/13/the-green-album-live-2024/). They have already played Exeter and Southampton, I’m also going to London and Nottingham.
@@ -65,7 +35,3 @@ When they finished the Album a short break before they returned to play a 4 trac
 After the gig I managed to get hold of the two set lists and then blag my way into the after party with Aimée and Badger who had wristbands due to being on the guest list. We had a few beers and chatted with friends. Phil had been shipped off to the Hare & Hounds to play a DJ set, but Paul was in attendance. Just before we left, it was getting cold and Badger was wearing shorts & a t-shirt, both Aimée and Badger showed Paul their tattoos and I said to Paul I bet you have Aimée tattooed on one arm and Badger on the other too which he replied “Yeah and I’ve got Dave on my Arse”.
 
 A most entertaining night where I danced with friends perhaps a little too hard, Monday will be the judge of that.
-
-## Set List
-
-[![Orbital Setlist O2 Institute, Birmingham, England, Green / Brown Album Tour 2024](/images/music/live/orbital/orbital-birmingham-2024-04-26-setlist.jpg)](https://www.setlist.fm/setlist/orbital/2024/o2-institute-birmingham-england-73abd6e5.html)
