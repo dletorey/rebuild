@@ -30,5 +30,8 @@
 		{% if tracks %}
 		{% include "partials/tracklist.html" %}
 		{% endif %}
+		{% if webmentions %}
+		{% include "partials/webmentions.html" %}
+		{% endif %}
 	</article>
 {% endblock %}

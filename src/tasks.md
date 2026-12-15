@@ -28,7 +28,7 @@ eleventyExcludeFromCollections: true
 - add [og:image generator](https://www.npmjs.com/package/eleventy-plugin-og-image)
 - ~~add h-card - microformats~~
 - change url structure
-- add webmentions
+- ~~add webmentions~~
 - ~~create links page and link to it from footer~~
 - light/dark toggle
 - create a [now page](https://nownownow.com/about)

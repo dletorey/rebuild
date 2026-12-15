@@ -15,6 +15,9 @@
 	{%- if album or (content and 'class="flickr-album"' in content) %}
 	{% include "css/flickr-album.css" %}
 	{%- endif %}
+	{%- if webmentions %}
+	{% include "css/webmentions.css" %}
+	{%- endif %}
 {% endset %}
 <!-- feed it through our cssmin filter to minify -->
 <style>
