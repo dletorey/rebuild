@@ -6,7 +6,7 @@
 {# If this is a tag, grab those items instead as one large collection #}
 {% if tag %}
 	{% set postListItems = collections[tag] | reverse %}
-	{% set pageHeaderTitle = 'Posts tagged with “' + tag + '”' %}
+	{% set pageHeaderTitle = tag + ' posts' %}
 {% endif %}
 
 {% block content %}

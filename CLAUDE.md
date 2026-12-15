@@ -88,9 +88,8 @@ Site changes are recorded by appending an entry to the end of `src/_data/changes
 
 ## Gotchas
 
-- `oldUrl` is case-sensitive. Ten posts in `src/travel/se-asia/thailand/` use `oldUrl`, so they currently get no redirect.
+- `oldUrl` is case-sensitive: `oldURL` is silently ignored and creates no redirect.
 - Collections are sorted by `displayOrder`, which no post sets. Newest-first order is a side effect of the comparator always returning `-1`, so take care when changing `sortByDisplayOrder`.
 - `olderThan(date, days)` returns true when the date is _newer_ than that many days.
-- `footer-links.html` loops over `links.links`, but the data key is `links.items`, so its hidden `rel="me"` links never render.
 - `src/robots.txt` is not output: `.txt` is neither a template format nor passed through.
-- The `*.11tydata.js` files are entirely commented out and have no effect.
+- Directory data files can add tags to every post below them: `se-asia.11tydata.js` adds "South East Asia" and `costa-rica.11tydata.js` adds "Costa Rica". These are added to the front matter tags without removing duplicates, so do not repeat them in a post or the tag shows twice. The other `*.11tydata.js` files (books, Thailand, Vietnam, Cambodia) are entirely commented out and have no effect.
