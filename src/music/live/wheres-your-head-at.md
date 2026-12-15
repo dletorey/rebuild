@@ -12,7 +12,7 @@ tags:
     "London"
   ]
 date: "2025-08-24"
-photo: /img/basement-jaxx/wheres-your-head-at-og.jpg
+photo: https://letorey.co.uk/images/music/live/basement-jaxx/wheres-your-head-at-og.jpg
 album: https://www.flickr.com/photos/dletorey/albums/72177720332519035
 oldUrl: /leets/wheres-your-head-at/
 setlists:

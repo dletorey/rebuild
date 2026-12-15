@@ -34,7 +34,9 @@ API responses are cached for 1 day in `.cache/` (gitignored).
 - `src/_includes/layouts/`: `base.html` is extended by `post.html` (posts and simple pages), `landing.html` (paginated lists and tag pages) and `links.html` (links page and change log, switched on `pageName`).
 - `src/_includes/partials/`: Nunjucks includes. `.html` files are processed as Nunjucks.
 - `src/_components/`: local Eleventy plugins that register async shortcodes (below). WebC is configured, but the only component, `flickr.webc`, is an unused stub.
-- `src/_data/`: global data. `helpers.js` provides nav active state; `changes.json` feeds the change log.
+- `src/**/*.11tydata.js`: directory data files that add tags to every post below them (see "Automatic tags").
+- `src/tags.md`: generates a `/tags/<slug>/` page for every tag, and also for each section collection.
+- `src/_data/`: global data, e.g. `site.json`, `author.json`, `navigation.json`, `footerNav.json` and `links.json` (links page and hidden footer `rel="me"` links). `helpers.js` provides nav active state; `changes.json` feeds the change log. `me.json` is unused.
 - `src/filters/`: date, array and Markdown filters, registered in the config.
 - Generated files: `src/_redirects.html` → `/_redirects` (Netlify), `src/rss.html` → `/feed.xml`, `src/humans.html` → `/humans.txt`, `src/httpstatuses/*.md` → `/404.html` etc.
 
@@ -77,10 +79,27 @@ oldUrl: /posts/old-path/ # optional, string or list; creates a 301
 ```
 
 - Keep dates quoted: the date filters use `DateTime.fromISO`, which needs a string, not a YAML date.
-- Older posts use `- artistName: https://…` for set lists. It still works, but prefer the `url` form.
+- Most older posts use `- artistName: https://…` for set lists. It still works, but prefer the `url` form.
 - Markdown has `breaks: true`, so single newlines become `<br>`. Raw HTML and Nunjucks work in posts.
 - Future-dated posts are published straight away; there is no draft or scheduling logic.
 - Pages that aren't posts need `eleventyExcludeFromCollections: true`.
+
+### Automatic tags
+
+Posts in these folders get tags from directory data files, in addition to their own:
+
+| Folder | Tag |
+| --- | --- |
+| `src/books/` | Book |
+| `src/books/fiction/` | Fiction |
+| `src/books/autobiographies/` | Autobiography |
+| `src/books/non-fiction/` | Non-Fiction |
+| `src/travel/se-asia/` | South East Asia |
+| `src/travel/central-america/costa-rica/` | Costa Rica |
+
+- Don't repeat these in a post's front matter: duplicates aren't removed, so the tag shows twice.
+- The file must be named exactly after its folder (`fiction/fiction.11tydata.js`), or Eleventy ignores it.
+- The Thailand, Vietnam and Cambodia files are commented out, so those posts set their country tag themselves.
 
 ## Change log
 
@@ -88,8 +107,9 @@ Site changes are recorded by appending an entry to the end of `src/_data/changes
 
 ## Gotchas
 
+- **Never tag a post "Books", "Food", "Music", "Tech", "Thoughts" or "Travel"**. `src/tags.md` already makes a page at that URL from the section collection, so the build fails with an output conflict. (Exact lowercase builds, but the tag page then lists the section collection.) Two tags that differ only in case or punctuation fail the same way.
 - `oldUrl` is case-sensitive: `oldURL` is silently ignored and creates no redirect.
 - Collections are sorted by `displayOrder`, which no post sets. Newest-first order is a side effect of the comparator always returning `-1`, so take care when changing `sortByDisplayOrder`.
 - `olderThan(date, days)` returns true when the date is _newer_ than that many days.
 - `src/robots.txt` is not output: `.txt` is neither a template format nor passed through.
-- Directory data files can add tags to every post below them: `se-asia.11tydata.js` adds "South East Asia" and `costa-rica.11tydata.js` adds "Costa Rica". These are added to the front matter tags without removing duplicates, so do not repeat them in a post or the tag shows twice. The other `*.11tydata.js` files (books, Thailand, Vietnam, Cambodia) are entirely commented out and have no effect.
+- `photo` in front matter sets `og:image` and is output as written, so it needs a full URL, e.g. `https://letorey.co.uk/images/…`.
