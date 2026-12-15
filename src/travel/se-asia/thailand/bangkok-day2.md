@@ -9,11 +9,12 @@ tags:
     "Boat Trip",
     "Reclining Buddha",
     "Sirocco",
-    "Sky Bar", "Thailand"
+    "Sky Bar",
+    "Thailand"
   ]
 date: "2025-11-21"
 album: https://flickr.com/photos/dletorey/albums/72177720330505660/
-oldURL: /se-asia/bangkok-day2/
+oldUrl: /se-asia/bangkok-day2/
 ---
 
 Today was the first full day in Bangkok and we had a full itinerary of sightseeing and tourist stuff.
