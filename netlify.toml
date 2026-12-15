@@ -1,0 +1,4 @@
+# Build command, publish directory and environment variables are set in the Netlify UI.
+
+[[plugins]]
+  package = "/plugins/netlify-plugin-posse"

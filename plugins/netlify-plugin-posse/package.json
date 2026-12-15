@@ -1,0 +1,5 @@
+{
+	"name": "netlify-plugin-posse",
+	"private": true,
+	"type": "module"
+}

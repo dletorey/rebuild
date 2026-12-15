@@ -57,6 +57,16 @@ Both fetch at build time and output static HTML with no client-side JS. `post.ht
 - The package's functions are imported directly rather than with `addPlugin`, which would put the API token in the template data. `getWebmentions` doesn't apply the package's `defaults`, so they are spread into the options.
 - New mentions only appear after a rebuild.
 
+### Publishing to Mastodon and Bluesky (POSSE)
+
+Posts with `- mastodon: true` or `- bluesky: true` under `social` are published there by [Bridgy](https://brid.gy/about#publishing), with a link back to the post.
+
+1. `partials/syndication.html` adds Bridgy's publish address and the text to post (`title: subTitle – description`) as invisible `<data>` elements. `post.html` marks posts up as an `h-entry`, which Bridgy needs, so keep the microformats classes (`h-entry`, `p-name`, `e-content`, `dt-published`, `u-url`).
+2. `plugins/netlify-plugin-posse` (enabled in `netlify.toml`) runs after each production deploy, waits for the page to be live and sends Bridgy a webmention. It does nothing for previews and local builds, and never fails the deploy.
+3. The deploy log gives the address of each published copy. Put it in the front matter in place of `true` to show an "Also on" link and stop asking Bridgy.
+
+Bridgy publishes each page address only once and can't edit posts. If a post's address changes while it is still set to `true`, it is published again.
+
 ### CSS
 
 Files in `src/_includes/css/` are concatenated, minified and inlined into every page by `partials/styles.html`; there are no external stylesheets. Add a new file to that partial. `setlists.css`, `flickr-album.css` and `webmentions.css` are only included on pages that need them.
@@ -84,6 +94,9 @@ tracks: # optional track list
   - artist: "…"
     track: "…"
     time: "…"
+social: # optional, publishes to each network; replace `true` with the copy's URL afterwards
+  - bluesky: true
+  - mastodon: true
 oldUrl: /posts/old-path/ # optional, string or list; creates a 301
 ---
 ```
