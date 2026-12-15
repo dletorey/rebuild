@@ -1,0 +1,13 @@
+{# `true` asks Bridgy to publish the post (see plugins/netlify-plugin-posse). A URL links to the published copy. #}
+{% set networkNames = { mastodon: 'Mastodon', bluesky: 'Bluesky' } %}
+<data class="u-url" value="{{ site.url }}{{ page.url }}"></data>
+{% for entry in social %}
+{% for network, value in entry %}
+{% if networkNames[network] and value === true %}
+<data class="bridgy-publish" value="https://brid.gy/publish/{{ network }}"></data>
+<data class="p-bridgy-{{ network }}-content" value="{{ title }}{% if subTitle %}: {{ subTitle }}{% endif %}{% if description %} – {{ description }}{% endif %}"></data>
+{% elif networkNames[network] and value %}
+<p>Also on <a class="u-syndication" rel="syndication" href="{{ value }}">{{ networkNames[network] }}</a></p>
+{% endif %}
+{% endfor %}
+{% endfor %}
