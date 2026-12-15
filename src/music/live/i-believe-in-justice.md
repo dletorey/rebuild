@@ -9,8 +9,8 @@ setlists:
   - artist: "New Model Army"
     url: "https://www.setlist.fm/setlist/new-model-army/2026/roundhouse-london-england-34821bb.html"
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n4llw2rdsc2k
+  - mastodon: https://front-end.social/@dletorey/117781648244701252
 ---
 
 For the second time this year I have attended a gig, in a circular venue, that I didn’t buy a ticket for. Both times were because Susan’s sister was unable to make it. The previous time was [My Bloody Valentine](/music/live/my-bloody-valetine-teenage-cancer-trust/) at Royal Albert Hall. This time was [New Model Army](https://en.wikipedia.org/wiki/New_Model_Army_(band)) at [The Roundhouse](https://en.wikipedia.org/wiki/Roundhouse_(venue)) in Camden. 
