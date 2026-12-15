@@ -26,7 +26,7 @@ There are no tests, linter or CI config. Verify changes by building and inspecti
 - `SETLISTFM_API_KEY`: if missing or the API is down, the build warns and links to setlist.fm instead.
 - `WEBMENTION_IO_TOKEN`: if missing or webmention.io is down, the site builds without new webmentions.
 
-API responses are cached for 1 day in `.cache/` (gitignored).
+API responses are cached for 1 day in `.cache/` (gitignored). On Netlify, `plugins/netlify-plugin-eleventy-cache` keeps that folder between builds. Without it, every build requests every set list again and uses up setlist.fm's daily limit (HTTP 429), and the pages fall back to plain links.
 
 ## Architecture
 
