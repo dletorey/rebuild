@@ -10,7 +10,7 @@
     {% for link in collections.social %}
       <li><a href={{ link.data.url }} rel="me">{{ link.data.name }}</a></li>
     {% endfor %}
-    {% for link in links.links %}{% if link.hCard %}
+    {% for link in links.items %}{% if link.hCard %}
 	  <li>
 	  	<a href="{{ link.url }}" rel="me">{{ link.name }}</a>
 	  </li>
