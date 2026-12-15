@@ -24,6 +24,7 @@ There are no tests, linter or CI config. Verify changes by building and inspecti
 
 - `FLICKR_API_KEY`: **the build fails** if it is missing, or if an album can't be fetched and isn't cached.
 - `SETLISTFM_API_KEY`: if missing or the API is down, the build warns and links to setlist.fm instead.
+- `WEBMENTION_IO_TOKEN`: if missing or webmention.io is down, the site builds without new webmentions.
 
 API responses are cached for 1 day in `.cache/` (gitignored).
 
@@ -47,9 +48,18 @@ Both fetch at build time and output static HTML with no client-side JS. `post.ht
 - `{% flickrAlbum album %}`: gallery from a Flickr album URL (`/albums/`, `/sets/` or `/gp/` short links). For extra albums in a post, add another front matter key and call the shortcode in the body (see `mexico-day-7.md`).
 - `{% setlists setlists %}`: a `<details>` per artist. Set lists with no songs are omitted.
 
+### Webmentions
+
+`src/_components/webmentions/eleventy-webmentions.js` fetches mentions from webmention.io with `@chrisburnell/eleventy-cache-webmentions` and adds a computed `webmentions` value to each page: groups of likes, reposts, bookmarks, replies and mentions, or `undefined` if there are none. `post.html` renders it with `partials/webmentions.html`.
+
+- Mentions of a page's `oldUrl` addresses are included. Private mentions are left out.
+- Mentions are untrusted input. Text is plain and escaped by Nunjucks, so never pass it to `| safe`; links and photos must be `http(s)`.
+- The package's functions are imported directly rather than with `addPlugin`, which would put the API token in the template data. `getWebmentions` doesn't apply the package's `defaults`, so they are spread into the options.
+- New mentions only appear after a rebuild.
+
 ### CSS
 
-Files in `src/_includes/css/` are concatenated, minified and inlined into every page by `partials/styles.html`; there are no external stylesheets. Add a new file to that partial. `setlists.css` and `flickr-album.css` are only included on pages that need them.
+Files in `src/_includes/css/` are concatenated, minified and inlined into every page by `partials/styles.html`; there are no external stylesheets. Add a new file to that partial. `setlists.css`, `flickr-album.css` and `webmentions.css` are only included on pages that need them.
 
 Use the tokens in `variables.css`: Utopia fluid type (`--step-*`) and space (`--sp-*`), and colours as `light-dark(var(--lm-*), var(--dm-*))`. If the gallery column widths in `flickr-album.css` change, update `SIZES` in `eleventy-flickr-album.js` to match.
 

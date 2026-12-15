@@ -1,0 +1,45 @@
+/* Webmentions, output by partials/webmentions.html */
+.webmentions h3 {
+  font-size: var(--step-1);
+}
+
+.webmentions__list {
+  display: grid;
+  gap: var(--sp-s);
+  padding: 0;
+  list-style: none;
+}
+
+.webmentions__list--people {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.webmentions__list li {
+  min-inline-size: 0;
+  overflow-wrap: anywhere; /* long URLs and handles */
+}
+
+.webmentions__list li > p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2xs);
+  margin-block: 0;
+}
+
+.webmentions__list img {
+  inline-size: 3rem;
+  block-size: 3rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.webmentions__list blockquote {
+  margin-block-start: var(--sp-2xs);
+}
+
+.webmentions__list blockquote p {
+  margin-block: 0;
+}

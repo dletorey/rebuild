@@ -1,0 +1,18 @@
+<section class="webmentions">
+  <h2>Webmentions</h2>
+  {% for group in webmentions %}
+  <h3>{{ group.title }}</h3>
+  <ul class="webmentions__list{% if not group.showText %} webmentions__list--people{% endif %}" role="list">
+    {% for item in group.items %}
+    <li>
+      <p>
+        {% if item.photo %}<img src="{{ item.photo }}" alt="" width="48" height="48" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+        <a href="{{ item.url }}" rel="nofollow ugc">{{ item.name }}</a>
+        {% if group.showText and item.date %}<small><time datetime="{{ item.date | w3DateFilter }}">{{ item.date | dateFilter }}</time></small>{% endif %}
+      </p>
+      {% if group.showText and item.text %}<blockquote cite="{{ item.url }}"><p>{{ item.text }}</p></blockquote>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</section>

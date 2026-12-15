@@ -313,6 +313,16 @@
         "created `setlist.css` stylesheet",
         "Setlist renders as static HTML at build time with no client-side JavaScript"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "pr": "45",
+      "preview": "45",
+      "changes": [
+        "Added `webmentions` web component",
+        "created `webmentions.css` stylesheet",
+        "created `webmentions.html` template"
+      ]
     }
   ]
 }
