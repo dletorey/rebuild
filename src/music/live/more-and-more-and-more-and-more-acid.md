@@ -14,7 +14,7 @@ setlists:
     note: "Featuring Dave Letorey"
 social:
   - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n4rx2g3old2h
-  - mastodon: true
+  - mastodon: https://front-end.social/@dletorey/117796082292754718
 ---
 
 Again, for the fourth time, I got to appear on stage and shout [**More Acid**](/tags/more-acid/) at a crowd of people.
