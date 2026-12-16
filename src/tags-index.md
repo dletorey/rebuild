@@ -5,8 +5,8 @@ layout: 'layouts/post.html'
 eleventyExcludeFromCollections: true
 permalink: '/tags/'
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n4sqctjzjy26
+  - mastodon: https://front-end.social/@dletorey/117797727089337519
 ---
 
 **{{ description }}**
