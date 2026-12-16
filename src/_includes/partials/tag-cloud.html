@@ -1,7 +1,7 @@
 <ul class="tags-list tag-cloud">
     {%- for tag in collections.allPosts | tagCloudIndex -%}
         <li class="tag">
-          <a href="/tags/{{ tag.tagName | slugify }}/" data-count="{{ tag.tagAmount }}">#{{ tag.tagName | title | replace(' ', '') }}&nbsp;<small class="count">{{ tag.tagAmount }}</small></a>
+          <a href="{% if tag.postUrl %}{{ tag.postUrl }}{% else %}/tags/{{ tag.tagName | slugify }}/{% endif %}" data-count="{{ tag.tagAmount }}">#{{ tag.tagName | title | replace(' ', '') }}&nbsp;<small class="count">{{ tag.tagAmount }}</small></a>
         </li>
     {%- endfor -%}
 </ul>
