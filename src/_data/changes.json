@@ -323,6 +323,18 @@
         "created `webmentions.css` stylesheet",
         "created `webmentions.html` template"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "pr": "47",
+      "preview": "47",
+      "changes": [
+        "Added a tag cloud",
+        "created `tag-cloud.css` stylesheet",
+        "added tag-cloud to 404 page",
+        "added tag-cloud to /tags",
+        "added tags link to footer"
+      ]
     }
   ]
 }
