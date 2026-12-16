@@ -1,0 +1,45 @@
+.tag-cloud li {
+  rotate: random(-9deg, 9deg);
+  transition: all 0.35s ease-out;
+}
+.tag-cloud a {
+  position: relative;
+  font-size: clamp(1rem, calc(1em * exp(calc(attr(data-count number) / 20))), 3rem);
+}
+.tag-cloud a .count {
+  position: relative;
+  background-color: light-dark(var(--dm-heading), var(--lm-heading));
+  color: light-dark(var(--dm-background), var(--lm-background));
+  border: 0.15em solid light-dark(var(--lm-background),var(--dm-background));
+  border-radius: 50%;
+  
+  /* Alignment - make number centered */
+  line-height: 0;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* Adjust as required: */
+  padding: 10px;
+  position: absolute;
+  top: -1em;
+  right: -1em;
+  /* left: 60%;
+  bottom: 60%; */
+}
+/* Height = width */
+.count::after {
+  content: "";
+  display: block;
+  padding-bottom: 100%;
+}
+.tag-cloud li:hover, .tag-cloud li:focus {
+  transform: scale(1.2);
+  rotate: 0deg;
+  z-index: 5;
+}
+.tag-cloud a:hover .count, .tag-cloud a:focus .count {
+  background-color: light-dark(var(--lm-background),var(--dm-background));
+  border-color: light-dark(var(--lm-heading),var(--dm-heading));
+  color: light-dark(var(--lm-heading),var(--dm-heading));
+}

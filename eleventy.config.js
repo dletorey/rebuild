@@ -3,11 +3,15 @@ import pluginWebc from "@11ty/eleventy-plugin-webc";
 import { RenderPlugin } from "@11ty/eleventy";
 import CleanCSS from "clean-css";
 import markdownIt from 'markdown-it';
+
 // Filters
 import { dateFilter, w3DateFilter, olderThan } from './src/filters/date-filters.js';
 import { filterByKey } from './src/filters/array-filters.js';
 import { mdLine, mdBlock } from './src/filters/markdown-filters.js';
+import { tagCloudIndex } from './src/filters/tag-cloud-index.js'
 import 'dotenv/config'; // loads .env into process.env
+
+// components
 import flickrAlbum from './src/_components/flickr-album/eleventy-flickr-album.js';
 import setlists from './src/_components/setlists/eleventy-setlists.js';
 import webmentions from './src/_components/webmentions/eleventy-webmentions.js';
@@ -20,6 +24,7 @@ export default function (eleventyConfig) {
 	eleventyConfig.addFilter('filterByKey', filterByKey);
 	eleventyConfig.addFilter('mdLine', mdLine);
 	eleventyConfig.addFilter('mdBlock', mdBlock);
+	eleventyConfig.addFilter('tagCloudIndex', tagCloudIndex);
 	eleventyConfig.addFilter("cssmin", function (code) {
 		return new CleanCSS({}).minify(code).styles;
 	});
