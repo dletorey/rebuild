@@ -13,7 +13,7 @@ setlists:
     artist: "Filter Sequence"
     note: "Featuring Dave Letorey"
 social:
-  - bluesky: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n4rx2g3old2h
   - mastodon: true
 ---
 
