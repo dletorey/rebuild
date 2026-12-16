@@ -331,7 +331,14 @@
       "changes": [
         "Added a tag cloud",
         "created `tag-cloud.css` stylesheet",
-        "added tag-cloud to 404 page",
+        "added tag-cloud to 404 page"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "pr": "48",
+      "preview": "48",
+      "changes": [
         "added tag-cloud to /tags",
         "added tags link to footer"
       ]
