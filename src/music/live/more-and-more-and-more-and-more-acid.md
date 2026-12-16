@@ -5,6 +5,16 @@ description: "The fourth time that I performed more acid, with Filter Sequence, 
 date: "2026-10-16"
 tags: ["Live", "Sunscreem", "Filter Sequence", "More Acid", "Dublin Castle", "Camden", "The Chapel"]
 album: https://flickr.com/photos/dletorey/albums/72177720336204292
+setlists:
+  - url: https://www.setlist.fm/setlist/sunscreem/2026/the-dublin-castle-london-england-437da76f.html
+    artist: "Sunscreem"
+    note: "Not complete"
+  - url: https://www.setlist.fm/setlist/filter-sequence/2026/the-dublin-castle-london-england-4b7da762.html
+    artist: "Filter Sequence"
+    note: "Featuring Dave Letorey"
+social:
+  - bluesky: true
+  - mastodon: true
 ---
 
 Again, for the fourth time, I got to appear on stage and shout [**More Acid**](/tags/more-acid/) at a crowd of people.
