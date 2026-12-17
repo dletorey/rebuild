@@ -5,8 +5,8 @@ description: "If you are at all interested in music, especially since the late 1
 date: "2026-12-17"
 tags: ["Andrew Weatherall", "Acid House", "House Music", "Remixes", "The Sabres of Paradise"]
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n4uxh3seyq25
+  - mastodon: https://front-end.social/@dletorey/117802724926854947
 ---
 
 I have just finished reading [Disco Pogo a tribute to Andrew Weatherall](https://store.discopogo.co/products/a-disco-pogo-tribute-to-andrew-weatherall) and it has brought me great joy and equal sadness.
