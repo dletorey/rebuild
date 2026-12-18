@@ -5,8 +5,8 @@ tags: ["Postcards", "San Jose", "Tortuguero", "Limon", "La Fortuna", "Uvita", "L
 date: '2026-12-18'
 album: https://www.flickr.com/photos/dletorey/albums/72177720337421055
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n4wuetedyg26
+  - mastodon: https://front-end.social/@dletorey/117807012425652403
 ---
 
 **{{ description }}**
