@@ -17,6 +17,8 @@ This is just a list of all the different Flora & Fauna I have seen in Costa Rica
 - Stachytarpheta mutabilis or commonly known as changeable velvetberry, coral porterweed, pink snakeweed, red snakeweed,or pink rat tail.
 - Calanthe tankervilleae, commonly known as the greater swamp-orchid, swamp lily, swamp orchid, nun's-hood orchid, nun's orchid, veiled orchid, or Lady Tankerville's swamp orchid
 - Pink bougainvillea
+- Anthurium commonly known as Flamingo flower
+- Passiflora miniata, commonly known as the red passionflower
 - Massive Yellow Bamboo
 - Thunbergia mysorensis, commonly known as the Mysore trumpetvine or lady's slipper vine
 - A tree growing out of a graffittied wall
