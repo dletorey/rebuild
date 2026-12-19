@@ -6,8 +6,8 @@ tags: ["Houston", "United Airlines"]
 date: '2026-12-18'
 # album: 
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n4yknt2len2d
+  - mastodon: https://front-end.social/@dletorey/117810832120042989
 ---
 
 ## United Airlines
