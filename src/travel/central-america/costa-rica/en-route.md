@@ -4,7 +4,8 @@ subTitle: "What a palaver!"
 description: "The decision to transfer through the US is not the best one I've ever had."
 tags: ["Houston", "United Airlines"]
 date: '2026-12-18'
-# album: 
+update: '2026-12-19'
+album: https://flickr.com/photos/dletorey/albums/72177720337507778
 social:
   - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n4yknt2len2d
   - mastodon: https://front-end.social/@dletorey/117810832120042989
@@ -62,3 +63,15 @@ Once we were sat in our seats there was a family of 4 sat behind us, one of the 
 I think I have decided that I shall not fly with United again and I also will not have a connection through the US.
 
 On the plus side, we are on holiday and currently flying over Guatemala and shall be landing in San Jose Costa Rica in an hour.
+
+## San Jose Airport
+
+This was a completely different experience. There was only 3 people in front of us at imigration and they were very friendly. We were asked 3 questions on entry:
+
+- Where is your first hotel
+- What date are you staying until (importantly not _when are you leaving_)
+- What do you do for a living
+
+We then collected our bags which was pretty quick and then our bags needed to go through an x-ray to get out of the airport.
+
+Then leaving the airport we found our driver to take us to our hotel, I am delighted that I didn't hire a car on the first day as I was so tired and then trying to navigate a new road system would have been horrendous.
