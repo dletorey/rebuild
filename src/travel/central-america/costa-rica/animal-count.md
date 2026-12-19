@@ -17,6 +17,18 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 - Blue Dragonfly
 - Variegated squirrel
 - Fly
+- Yellow butterfly
+- White butterfly
+- Cat - walked into a drain
+- Eastern giant swallowtail butterflies mating
+- Siproeta stelenes (malachite) commonly known as Brush-footed butterfly
+- Monarch butterfly
+- Chlosyne janais, commonly know as crimson patch or janais patch
+- Hairy tarchon caterpillar, commonly known as the shag-carpet caterpillar
+- Morpho Butterfly Pupa
+- Lebeau Moth Pupa
+- Tiger Longwing Butterfly
+- Great-tailed grackle
 
 ## Tortuguero
 
