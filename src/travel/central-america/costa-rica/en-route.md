@@ -1,7 +1,7 @@
 ---
 title: "En-Route to Costa Rica"
 subTitle: "What a palaver!"
-description: ""
+description: "The decision to transfer through the US is not the best one I've ever had."
 tags: ["Houston", "United Airlines"]
 date: '2026-12-18'
 # album: 
