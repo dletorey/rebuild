@@ -5,8 +5,8 @@ tags: ["San Jose", "Butterflies", "Pre-Columbian Gold Museum", "Ice Cream", "Cen
 date: '2026-12-19'
 album: https://flickr.com/photos/dletorey/albums/72177720337648264/
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n5556tlkrd2h
+  - mastodon: https://front-end.social/@dletorey/117821143483998089
 ---
 
 ## Hotel Aranjuez
