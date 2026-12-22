@@ -5,8 +5,8 @@ tags: ["San Jose", "Naranjo", "Heredia"]
 date: '2026-12-20'
 album: https://flickr.com/photos/dletorey/albums/72177720337353691
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n5c6jnekcj2s
+  - mastodon: https://front-end.social/@dletorey/117832496513775828
 ---
 
 Today we went to pick our rental car for the holiday, we got an Uber to the rental place. The cost was half of what the drive who picked us up from the airport to take us to the hotel, but the convenience of having someone wait for us was super valuable.
