@@ -66,14 +66,14 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 - Baby blue heron (was white)
 - Long-billed curlew
 - Sand bubbler crabs
-- Flock of black vultures 
+- Flock of black vultures
 - Sanderling
-- Morpho butterfly 
+- Morpho butterfly
 - Chicken
 - Black chicken
 - Juvenile rain or robber frogs
 - Toucan
-- Eastern giant swallowtail butterfly 
+- Eastern giant swallowtail butterfly
 - Montezuma oropendola
 
 ## Limon
