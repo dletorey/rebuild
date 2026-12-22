@@ -46,7 +46,7 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 - Fish
 - Brachymesia furcata, commonly known as the red-tailed pennant
 - Little-scaled least gecko
-- Black vulture 
+- Black vulture
 - Tiger Heron bird
 - Green parrot
 - Snake bird piano bird

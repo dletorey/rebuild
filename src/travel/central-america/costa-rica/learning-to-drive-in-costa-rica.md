@@ -4,9 +4,9 @@ description: "Today we went to pick-up our car for the trip and we then went for
 tags: ["San Jose", "Naranjo", "Heredia"]
 date: '2026-12-20'
 album: https://flickr.com/photos/dletorey/albums/72177720337353691
-# social:
-#   - bluesky: true
-#   - mastodon: true
+social:
+  - bluesky: true
+  - mastodon: true
 ---
 
 Today we went to pick our rental car for the holiday, we got an Uber to the rental place. The cost was half of what the drive who picked us up from the airport to take us to the hotel, but the convenience of having someone wait for us was super valuable.
