@@ -45,6 +45,36 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 - Snail kite
 - Fish
 - Brachymesia furcata, commonly known as the red-tailed pennant
+- Little-scaled least gecko
+- Black vulture 
+- Tiger Heron bird
+- Green parrot
+- Snake bird piano bird
+- Blue heron bird
+- Green back heron
+- Montezuma bird
+- Jackana bird
+- Green iguana
+- Howler monkey
+- Cayman
+- Red insect
+- Green ibis
+- Red headed woodpecker
+- Single duck
+- Green-and-rufous kingfisher
+- Spider monkey
+- Baby blue heron (was white)
+- Long-billed curlew
+- Sand bubbler crabs
+- Flock of black vultures 
+- Sanderling
+- Morpho butterfly 
+- Chicken
+- Black chicken
+- Juvenile rain or robber frogs
+- Toucan
+- Eastern giant swallowtail butterfly 
+- Montezuma oropendola
 
 ## Limon
 
