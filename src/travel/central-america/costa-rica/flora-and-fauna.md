@@ -40,3 +40,7 @@ This is just a list of all the different Flora & Fauna I have seen in Costa Rica
 - Calliandra tergemina
 - Bixa orellana, also known as achiote
 - Coconut Tree
+- Pachira aquatica known by its common names Malabar chestnut, French peanut
+- Brown Cacoa
+- A palm leaf fallen into the water the reflection creates a square pattern
+- Centrosema virginianum is known by the common names of spurred butterfly pea
