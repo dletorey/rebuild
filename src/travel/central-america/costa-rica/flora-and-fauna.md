@@ -22,3 +22,21 @@ This is just a list of all the different Flora & Fauna I have seen in Costa Rica
 - Massive Yellow Bamboo
 - Thunbergia mysorensis, commonly known as the Mysore trumpetvine or lady's slipper vine
 - A tree growing out of a graffittied wall
+- Beehive Ginger Zingiber spectabile
+- Heliconia collinsiana
+
+## Tortuguero
+
+- Alpinia purpurata, commonly referred to as red ginger
+- Canna 'Yellow King Humbert'
+- Arundina graminifolia, also called bamboo orchid
+- Solanum quitoense, known as naranjilla "little orange"
+- Curled up fern shoot
+- Heliconia psittacorum parakeet flower
+- Anthurium crenatum, the scalloped laceleaf
+- Impatiens spreading carmine red
+- Trumpetwood fallen leaf
+- Musa velutina, the hairy banana or pink banana
+- Calliandra tergemina
+- Bixa orellana, also known as achiote
+- Coconut Tree

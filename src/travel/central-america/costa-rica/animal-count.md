@@ -32,6 +32,20 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 
 ## Tortuguero
 
+- Cows
+- Horses
+- Goat
+- Little dogs
+- A swarm of yellow butterflies
+- Leaf cutter ants
+- Two Toucans
+- White Egret
+- Black egret
+- Kingfisher
+- Snail kite
+- Fish
+- Brachymesia furcata, commonly known as the red-tailed pennant
+
 ## Limon
 
 ## La Fortuna
