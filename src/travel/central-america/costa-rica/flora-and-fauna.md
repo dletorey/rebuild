@@ -44,3 +44,4 @@ This is just a list of all the different Flora & Fauna I have seen in Costa Rica
 - Brown Cacoa
 - A palm leaf fallen into the water the reflection creates a square pattern
 - Centrosema virginianum is known by the common names of spurred butterfly pea
+- Meliosma vernicosa

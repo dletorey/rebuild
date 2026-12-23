@@ -10,3 +10,5 @@ social:
 ---
 
 **{{ description }}**
+
+I have bought 45 stamps in Costa Rica to send all the postcards these cost 68,000 CRC (£120).
