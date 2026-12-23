@@ -5,8 +5,8 @@ tags: ["San Jose", "Tortuguero", "Rest Casa Manigua", "Post Office", "Boat"]
 date: '2026-12-21'
 album: https://flickr.com/photos/dletorey/albums/72177720337685894
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n5eppeoexn2d
+  - mastodon: https://front-end.social/@dletorey/117838208963603807
 ---
 
 ## Stamps
