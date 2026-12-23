@@ -7,8 +7,8 @@ date: '2026-12-18'
 update: '2026-12-23'
 album: https://flickr.com/photos/dletorey/albums/72177720337496337/
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n5dttz2tlp2w
+  - mastodon: https://front-end.social/@dletorey/117836248867136010
 ---
 
 This is just a list of all the different animals I have seen in Costa Rica. [Read about my trip to Costa Rica](/costa-rica/).
