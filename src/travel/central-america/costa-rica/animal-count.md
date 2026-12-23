@@ -4,7 +4,11 @@ subTitle: "Animals I have seen in Costa Rica"
 description: "This is a list of all the animals I have spotted in Costa Rica, grouped by location"
 tags: ["Animals", "San Jose", "Tortuguero", "Limon", "La Fortuna", "Uvita"]
 date: '2026-12-18'
+update: '2026-12-23'
 album: https://flickr.com/photos/dletorey/albums/72177720337496337/
+social:
+  - bluesky: true
+  - mastodon: true
 ---
 
 This is just a list of all the different animals I have seen in Costa Rica. [Read about my trip to Costa Rica](/costa-rica/).
