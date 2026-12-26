@@ -40,7 +40,7 @@ We had to wait a little while to board our boat while all the other boats got ou
 
 We saw many animals on this tour, but only because Bernal was an expert in spotting them, if we had been on our own, we would only have seen the birds, like the Snake/Piano Bird showing off by spreading its wings. There is no way we would have spotted things link the Cayman, which we saw two of. We also would not have known the names of all the animals that we'd seen.
 
-We were in the canoe just over 25 hours. I can not recommend highly enough how great it was to have a guide with their expertise and local knowledge.
+We were in the canoe just over 2.5 hours. I can not recommend highly enough how great it was to have a guide with their expertise and local knowledge.
 
 {% flickrAlbum canoeTour %}
 
