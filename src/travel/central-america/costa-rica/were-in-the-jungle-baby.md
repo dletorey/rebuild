@@ -9,8 +9,8 @@ beach: https://flickr.com/photos/dletorey/albums/72177720337700339
 nightTour: https://flickr.com/photos/dletorey/albums/72177720337712694
 aroundTortuguero: https://flickr.com/photos/dletorey/albums/72177720337553857
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n5lqohwukc25
+  - mastodon: https://front-end.social/@dletorey/117854040000334903
 ---
 
 Today was our first full day in Tortuguero and we had 2 tours both at 6 O,Clock:
