@@ -45,6 +45,9 @@ This is just a list of all the different Flora & Fauna I have seen in Costa Rica
 - A palm leaf fallen into the water the reflection creates a square pattern
 - Centrosema virginianum is known by the common names of spurred butterfly pea
 - Meliosma vernicosa
+- Ear Fungus
+- Sarcoscypha coccinea, commonly known as the scarlet elf cup, scarlet elf cap
+- Tyromyces cinnamomeus white cheese polypore fungus
 
 ## Limon
 

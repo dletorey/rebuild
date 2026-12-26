@@ -88,7 +88,7 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 - Wandering spider
 - Common Katydid
 - Opossum
-- Toucan
+- Yellow Throated Toucan
 - Rhino Katydid
 - Imantodes cenchoa, also known commonly as the blunthead tree snake
 - Iguana
@@ -106,6 +106,9 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 - Red Poison Dart Frog
 - Black Red Poison Dart Frog
 - Blue Dragonfly
+- Palm Cockatoo
+- Poplar leaf beetle
+- Anartia fatima, the banded peacock butterfly
 - Chameleon
 - Roadside Hawk
 
