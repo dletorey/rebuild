@@ -102,8 +102,37 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 - Emilia's robber frog
 - Leaf Insect
 - Melissa Frog
+- Agouti
+- Red Poison Dart Frog
+- Black Red Poison Dart Frog
+- Blue Dragonfly
+- Chameleon
+- Roadside Hawk
 
 ## Limon
+
+- White-faced capuchin monkey
+- Brown anole
+- White Horse ([without a black dog atop of it](https://www.youtube.com/watch?v=M60Cx5yl7Js))
+- Keel-billed toucan
+- Giant green macaw
+- Scarlet macaw
+- Red brocket deer
+- White tailed deer
+- American crocodile
+- Spectacled cayman
+- Striped owl
+- Spectacled owl
+- Blue booby
+- Nicaraguan slider turtle
+- Paca (called Al)
+- Black bellied whistling duck
+- Chachalaca
+- Collared peccary
+- Keel-billed toucan
+- Ringed tree boa
+- Eyelash palm pit viper
+- Neotropical rattlesnake
 
 ## La Fortuna
 
