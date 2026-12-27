@@ -2,7 +2,7 @@
 title: "We're in the Jungle Baby!"
 subTitle: "Two tours at 6 O'Clock"
 description: "Today was our fist full day in Tortuguero and we started big and early."
-tags: ["Tortuguero", "Canoe Tour", "Wildlife", "Beach", "Turtles", "Night Tour", "Sloths", "Boat"]
+tags: ["Tortuguero", "Canoe Tour", "Jungle", "Wildlife", "Beach", "Turtles", "Night Tour", "Sloths", "Boat"]
 date: '2026-12-22'
 canoeTour: https://flickr.com/photos/dletorey/albums/72177720337700309/
 beach: https://flickr.com/photos/dletorey/albums/72177720337700339

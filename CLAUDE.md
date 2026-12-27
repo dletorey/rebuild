@@ -71,6 +71,8 @@ Bridgy publishes each page address only once and can't edit posts. If a post's a
 
 Files in `src/_includes/css/` are concatenated, minified and inlined into every page by `partials/styles.html`; there are no external stylesheets. Add a new file to that partial. `setlists.css`, `flickr-album.css` and `webmentions.css` are only included on pages that need them.
 
+Don't use CSS nesting: the `cssmin` filter (clean-css) doesn't understand it and drops or flattens nested rules.
+
 Use the tokens in `variables.css`: Utopia fluid type (`--step-*`) and space (`--sp-*`), and colours as `light-dark(var(--lm-*), var(--dm-*))`. If the gallery column widths in `flickr-album.css` change, update `SIZES` in `eleventy-flickr-album.js` to match.
 
 ## Writing posts
@@ -98,8 +100,11 @@ social: # optional, publishes to each network; replace `true` with the copy's UR
   - bluesky: true
   - mastodon: true
 oldUrl: /posts/old-path/ # optional, string or list; creates a 301
+pageNav: false # optional, hides the "On this page" list of headings
 ---
 ```
+
+- `post.html` gives every h2–h6 in the content an `id` (via the `pageNav` filter) and lists them, nested by level, in a collapsed "On this page" `<details>` when there are at least two. Headings from the set list, album and track list partials appear only if they are inside `content`.
 
 - Keep dates quoted: the date filters use `DateTime.fromISO`, which needs a string, not a YAML date.
 - Most older posts use `- artistName: https://…` for set lists. It still works, but prefer the `url` form.
