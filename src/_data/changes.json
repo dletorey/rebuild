@@ -342,6 +342,17 @@
         "added tag-cloud to /tags",
         "added tags link to footer"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "pr": "49",
+      "preview": "49",
+      "changes": [
+        "added pageNav filter to create a list of links to headings",
+        "added a page nav partial",
+        "added conditional css for page nav",
+        "added the page nav to the posts layout"
+      ]
     }
   ]
 }

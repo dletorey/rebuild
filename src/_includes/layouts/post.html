@@ -2,6 +2,10 @@
 
 {% set pageHeaderTitle = title %}
 
+{# Give headings ids and list them; turn the list off with `pageNav: false` #}
+{% set pageNavData = content | pageNav %}
+{% set showPageNav = pageNav !== false and pageNavData.headings.length > 1 %}
+
 {# Render post date and any tags that this post has been filed under #}
 {% set pageHeaderSummary %}
 	{% if date %}
@@ -18,8 +22,11 @@
 {% block content %}
 	<article class="h-entry">
 		{% include "partials/page-header.html" %}
+		{% if showPageNav %}
+		{% include "partials/page-nav.html" %}
+		{% endif %}
 		<section class="content e-content">
-			{{ content | safe }}
+			{{ pageNavData.html | safe }}
 		</section>
 		{% if setlists %}
 			{% setlists setlists %}

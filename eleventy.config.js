@@ -8,6 +8,7 @@ import markdownIt from 'markdown-it';
 import { dateFilter, w3DateFilter, olderThan } from './src/filters/date-filters.js';
 import { filterByKey } from './src/filters/array-filters.js';
 import { mdLine, mdBlock } from './src/filters/markdown-filters.js';
+import { pageNav } from './src/filters/page-nav.js';
 import { tagCloudIndex } from './src/filters/tag-cloud-index.js'
 import 'dotenv/config'; // loads .env into process.env
 
@@ -25,6 +26,7 @@ export default function (eleventyConfig) {
 	eleventyConfig.addFilter('mdLine', mdLine);
 	eleventyConfig.addFilter('mdBlock', mdBlock);
 	eleventyConfig.addFilter('tagCloudIndex', tagCloudIndex);
+	eleventyConfig.addFilter('pageNav', pageNav);
 	eleventyConfig.addFilter("cssmin", function (code) {
 		return new CleanCSS({}).minify(code).styles;
 	});

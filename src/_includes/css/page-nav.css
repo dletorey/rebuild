@@ -1,0 +1,81 @@
+/* No CSS nesting here: clean-css flattens nested rules wrongly when minifying. */
+.page-nav {
+  margin-block-end: var(--sp-m);
+  padding: var(--sp-s);
+  max-inline-size: 60ch;
+  border-inline-start: 5px solid light-dark(var(--lm-heading), var(--dm-heading));
+}
+.page-nav summary {
+  cursor: pointer;
+  inline-size: fit-content;
+  font-size: var(--step-1);
+  font-weight: bold;
+  color: light-dark(var(--lm-heading), var(--dm-heading));
+}
+.page-nav details[open] > summary {
+  margin-block-end: var(--sp-2xs);
+}
+/* Slide open and shut; without interpolate-size it opens instantly */
+.page-nav details::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+.page-nav details:not([open])::details-content {
+  block-size: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page-nav details::details-content {
+    transition: block-size, content-visibility;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in-out;
+    transition-behavior: allow-discrete;
+  }
+}
+/* Outline numbering (1, 1.1, 1.1.1) so sub-headings read as part of the heading above.
+   Counters in ::before, as Safari ignores `content` on ::marker. Inside <nav>,
+   list-style: none keeps the list semantics in Safari. */
+.page-nav__list {
+  display: grid;
+  gap: var(--sp-3xs);
+  padding: 0;
+  list-style: none;
+  counter-reset: page-nav;
+}
+.page-nav__list > li {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 0.5ch;
+  counter-increment: page-nav;
+}
+.page-nav__list > li::before {
+  content: counters(page-nav, ".") ".";
+  font-variant-numeric: tabular-nums;
+}
+/* Sub-headings sit under their heading's text, marked by a line */
+.page-nav__list > li > .page-nav__list {
+  grid-column: 2;
+  margin-block-start: var(--sp-3xs);
+  padding-inline-start: var(--sp-2xs);
+  border-inline-start: 2px solid light-dark(var(--lm-heading), var(--dm-heading));
+}
+.page-nav__list .page-nav__list {
+  font-size: var(--step--1);
+}
+.page-nav__list .page-nav__list .page-nav__list {
+  font-size: inherit;
+}
+/* Extra indent for skipped levels, e.g. an h4 straight after an h2 */
+.page-nav__list [data-skip="1"] {
+  margin-inline-start: var(--sp-m);
+}
+.page-nav__list [data-skip="2"] {
+  margin-inline-start: calc(2 * var(--sp-m));
+}
+.page-nav__list [data-skip="3"] {
+  margin-inline-start: calc(3 * var(--sp-m));
+}
+/* Keep headings clear of the top edge when jumped to */
+.e-content :is(h2, h3, h4, h5, h6)[id] {
+  scroll-margin-block-start: var(--sp-m);
+}

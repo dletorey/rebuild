@@ -1,0 +1,17 @@
+{# "On this page" links to the headings in the post. Expects `pageNavData` from the pageNav filter. #}
+{%- macro pageNavList(items) %}
+<ol class="page-nav__list">
+	{%- for item in items %}
+	<li{% if item.skip > 0 %} data-skip="{{ item.skip }}"{% endif %}>
+		<a href="#{{ item.id }}">{{ item.text | safe }}</a>
+		{%- if item.children.length %}{{ pageNavList(item.children) }}{% endif %}
+	</li>
+	{%- endfor %}
+</ol>
+{%- endmacro %}
+<nav class="page-nav" aria-labelledby="page-nav-title">
+	<details>
+		<summary id="page-nav-title">On this page</summary>
+		{{ pageNavList(pageNavData.headings) }}
+	</details>
+</nav>
