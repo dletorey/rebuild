@@ -9,8 +9,8 @@ lastDayTortuguero: https://flickr.com/photos/dletorey/albums/72177720337422836/
 nightTour: https://flickr.com/photos/dletorey/albums/72177720337712694
 aroundTortuguero: https://flickr.com/photos/dletorey/albums/72177720337553857
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n5oqqr2m4p2w
+  - mastodon: https://front-end.social/@dletorey/117860800379864067
 ---
 
 Today we had the first real lie in of the holiday and had a lazy start. About 10:00 we went and had breakfast and coffee at Thirema Cafe, before heading back to get ready for our walk through the jungle.

@@ -53,3 +53,6 @@ This is just a list of all the different Flora & Fauna I have seen in Costa Rica
 
 - Tropical almond tree
 - Acalypha hispida, the chenille plant (looks like red pipe-cleaners)
+- Lobster claw flower
+- Red torch ginger
+- Sour orange fruit
