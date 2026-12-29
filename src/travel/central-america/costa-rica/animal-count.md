@@ -20,6 +20,7 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 - Variegated squirrel
 - Blue Dragonfly
 - Variegated squirrel
+- Great Kiskadee
 - Fly
 - Yellow butterfly
 - White butterfly
@@ -138,6 +139,21 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 - Neotropical rattlesnake
 - Nyssodesmus python commonly called the python millipede or large forest-floor millipede
 
+## Road to La Fortuna
+
+- Sheep
+- Cows
+- Horses
+- Buffalo
+- Geese
+- Black Vultures
+- Roadside Hawk
+- Turkey
+- Dogs
+- Great Kiskadee
+
 ## La Fortuna
+
+- Great Kiskadee
 
 ## Uvita
