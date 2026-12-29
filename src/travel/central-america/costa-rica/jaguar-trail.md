@@ -29,6 +29,8 @@ The Tortuguero National Park, is on a stretch of land in between the canal and t
 
 We then headed back toward the village, when we got most of the way back we saw a sloth, but this tme it was only 2 metres above our head and not high up in the canopy.
 
+On the way out of the park we spotted a [Clapton FC](https://www.claptoncfc.co.uk/) sticker, which is a local football team to us in Newham.
+
 I can not recommend Rubier more highly as a guide if you ever go to Tortuguero and honestly if you are going to Costa Rica, it should be high on your list.
 
 {% flickrAlbum jaguarTrail %}
