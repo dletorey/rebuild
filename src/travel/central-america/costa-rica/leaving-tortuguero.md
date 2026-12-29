@@ -20,3 +20,5 @@ The boat trip back to La Pavona took about an hour and on the way I saw a Chamel
 The drive was pretty easy and the roads weren't too busy. Just as we were arriving into Limon we stopped at a [Rancho Buffalo](https://maps.app.goo.gl/BkN9YNZpv4VXmbUK8) to use the bathroom and get some food. In the trees (high up) we saw White-faced capuchin monkeys.
 
 When we got to our hotel, checked-in, and some food in the restaurant and had an early night.
+
+We asked the hotel if they had a laundry service and they did not, I asked if there was a launderette near by and they said yes but nothing would be open until Monday (27 December), due to Christmas.
