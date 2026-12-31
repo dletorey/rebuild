@@ -56,3 +56,22 @@ This is just a list of all the different Flora & Fauna I have seen in Costa Rica
 - Lobster claw flower
 - Red torch ginger
 - Sour orange fruit
+
+## La Fortuna
+
+- Inga edulis, known as ice-cream bean tree
+- Momordica charantia commonly called bitter melon
+- Bauhinia monandra commonly called pink bauhinia, orchid tree, butterfly flower, or Napoleon's plume
+- Calathea crotalifera—commonly called rattlesnake plant, rattle shaker, or cascabel
+- Heliconia vellerigera (often called furry heliconia, King Kong heliconia, or donkey's tail
+- Cespedesia spathulata commonly called membrillo de montaña or John Crow wood
+- Red flower in the jungle in Costa Rica
+- Calophyllum longifolium commonly known in Costa Rica as Santa María or Cedro María
+- Red branches of Chamaedorea oblongata often called tepejilote jade or a "xate" palm
+- Guzmania often called tufted airplants
+- Monstera fruit
+- Euterpe precatoria red exposed roots
+- Coprinellus disseminatus Fairy inkcaps also called trooping crumble caps
+- Philodendron tenue leaf
+- Lecanosticta acicola fungi
+- Palicourea lasiorrhachis often called cafecillo or zorrillo amarillo

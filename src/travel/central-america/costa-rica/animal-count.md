@@ -155,5 +155,35 @@ This is just a list of all the different animals I have seen in Costa Rica. [Rea
 ## La Fortuna
 
 - Great Kiskadee
+- 2m Green iguana
+- Hummingbird
+- Butterfly pupa
+- Nyssodesmus python also known as the python millipede or large forest-floor millipede
+- blue-gray gnatcatcher
+- Scarlet Macaw
+- Bat
+- Common house gecko
+- Banded peacock butterfly
+- Great kiskadee
+- Stripped basilisk
+- Bunny rabbits (in a pet shop)
+- Yellow chicks (in a pet shop)
+- Quail (in a pet shop)
+- Red eyed green tree frog
+- Leaf-cutter ants
+- Broad billed motmot
+- Porthidium nasutum Rainforest hognosed pitviper
+- Spiders web that looks like a hammock
+- Poison dart tree frog
+- Nannotrigona- stingless bee and their tube hive
+- Smooth helmet basilisk
+- Bothriechis schlegelii, known commonly as the highland eyelash-pitviper, Schlegel's eyelash-pitviper, eyelash viper or eyelash palm viper
+- Black velvet ant
+- Spider monkey
+- Lubber grasshopper nymphs
+- Odontomachus erythrocephalus is a large, red-headed trap-jaw ant
+- White nosed coati
+- Turkey vulture
+- Amazon kingfisher
 
 ## Uvita
