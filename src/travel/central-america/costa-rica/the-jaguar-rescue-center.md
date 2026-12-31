@@ -7,8 +7,8 @@ date: '2026-12-25'
 jaguarRescueCenter: https://flickr.com/photos/dletorey/albums/72177720337603612
 puertoViejo: https://flickr.com/photos/dletorey/albums/72177720337750134
 social:
-  - bluesky: true
-  - mastodon: true
+  - bluesky: https://bsky.app/profile/letorey.co.uk/post/3n5yssncohb2l
+  - mastodon: https://front-end.social/@dletorey/117883463255979898
 ---
 
 ## Iriria Coffee
